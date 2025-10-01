@@ -1,0 +1,11 @@
+C:\Users\2EM\Desktop\C#program\ZoologicoDigital\ZoologicoDigital\obj\Debug\ZoologicoDigital.csproj.AssemblyReference.cache
+C:\Users\2EM\Desktop\C#program\ZoologicoDigital\ZoologicoDigital\obj\Debug\ZoologicoDigital.csproj.CoreCompileInputs.cache
+C:\Users\2EM\Desktop\C#program\ZoologicoDigital\ZoologicoDigital\bin\Debug\ZoologicoDigital.exe.config
+C:\Users\2EM\Desktop\C#program\ZoologicoDigital\ZoologicoDigital\bin\Debug\ZoologicoDigital.exe
+C:\Users\2EM\Desktop\C#program\ZoologicoDigital\ZoologicoDigital\bin\Debug\ZoologicoDigital.pdb
+C:\Users\2EM\Desktop\C#program\ZoologicoDigital\ZoologicoDigital\obj\Debug\ZoologicoDigital.exe
+C:\Users\2EM\Desktop\C#program\ZoologicoDigital\ZoologicoDigital\obj\Debug\ZoologicoDigital.pdb
+C:\Users\2EM\Downloads\ZoologicoDigital26\ZoologicoDigital\ZoologicoDigital\obj\Debug\ZoologicoDigital.csproj.AssemblyReference.cache
+C:\Users\2EM\Downloads\ZoologicoDigital26\ZoologicoDigital\ZoologicoDigital\obj\Debug\ZoologicoDigital.csproj.CoreCompileInputs.cache
+C:\Users\2EM\Downloads\ZoologicoDigital26\ZoologicoDigital\ZoologicoDigital\obj\Debug\ZoologicoDigital.exe
+C:\Users\2EM\Downloads\ZoologicoDigital26\ZoologicoDigital\ZoologicoDigital\obj\Debug\ZoologicoDigital.pdb
